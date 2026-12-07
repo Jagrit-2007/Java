@@ -207,11 +207,14 @@ public class questions {
 
         int[][] multiMatrix = new int[matrix1.length][matrix2[0].length];
 
-        for(int i = 0; i < matrix1.length; i++)
+        for(int i = 0; i < matrix1.length; i++) // R1
         {
-            for(int j = 0; j < matrix2[0].length; j++)
+            for(int j = 0; j < matrix2[0].length; j++) // C2
             {
-
+                for(int k = 0; k < matrix1[0].length; k++) // C1
+                {
+                    multiMatrix[i][j] += matrix1[i][k] * matrix2[k][j]; // ij += ik * kj
+                }
             }
         }
 
@@ -281,13 +284,6 @@ public class questions {
         int det3x3 = (a * (e*i - f*h)) - (b * (d*i - f*g)) + (c * (d*h - g*e));
 
         System.out.println("Determinant of 3x3 matrix: " + det3x3);
-
-
-
-
-
-
-
 
     }
 }

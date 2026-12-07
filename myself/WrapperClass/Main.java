@@ -6,8 +6,27 @@ public class Main {
         
         // Wrapper Class : allows primitive values (int, char, doube, boolean) to be USED as OBJECTS 
         // it allows the use of collection frameworks and static utitlity methods
+        // All wrapper classes belong to the automatically imported java.lang package.
+        // Wrappers are immutable
 
-        // Autoboxing technique
+        // Java collections such as ArrayList, LinkedList, HashSet and TreeSet work with objects, not primitive types.
+        // // Therefore, this is invalid: 
+        // ArrayList<int> numbers = new ArrayList<>();
+
+        // (in case if its possible) cpnverting string to primitive datatype
+        // Converting string to int use : Integer.parseInt()
+        // converting string to float use : Float.parseFloat()
+        // converting string to double : Double.parseDouble()
+        // converting string to boolan : Boolean.parseBoolean()
+        // converting string to long : Long.parseLong()
+
+
+        // converting primtive datatype to string
+        // converting int to string : Integer.toString(number);
+
+
+        
+        // Autoboxing technique : primitive datatype to wrapper object
 
         Integer f = 300;
         Character g = '*';

@@ -14,6 +14,7 @@ public class Main {
         // try{} , catch(){} , finally{}
 
         // Exception can be handled with code, BUT ERRORS CAN'T BE HANDLED WITH CODE
+        // STATEMENTS AFTER EXCEPTION ARE SKIPPED
 
 
         // Exception in thread "main" java.lang.ArithmeticException: / by zero
@@ -24,6 +25,9 @@ public class Main {
         // System.out.println(num);
 
         // when working with InputMismatchException , import java.util.InputMismatchException;
+
+        // Both Error and Exception inherit from Throwable. Exceptions may often be handled by an application,
+        //  while errors usually represent serious JVM or system-level problems.
 
         try{
             System.out.println(1 / 0);
@@ -66,6 +70,14 @@ public class Main {
             System.out.println("Division: " + res);
         }
 
-        scanner.close();
+        // ArrayIndexOutOfBondsException
+
+        int[] nums = {10,20,30};
+        try{
+            System.out.println(nums[5]);
+        } catch(ArrayIndexOutOfBoundsException e){
+            System.out.println("Invalid array index");
+        }
+
     }
 }

@@ -72,7 +72,7 @@ public class Constructors{
         Student std1 = new Student(name, age);
 
         
-        std1.display(name, age);
+        std1.display();
 
         scanner.close();
     }

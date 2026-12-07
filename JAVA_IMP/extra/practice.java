@@ -1,4 +1,3 @@
-package JAVA_IMP;
 import java.util.Arrays;
 
 public class practice {

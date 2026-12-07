@@ -1,5 +1,4 @@
-package Strings;
-
+package Chitkara_Classes.Strings;
 public class Main {
     
     public static void main(String[] args) {

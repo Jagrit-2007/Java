@@ -1,7 +1,3 @@
-package OOPS;
-
-
-
 // ABSTRACT CLASS
 
 

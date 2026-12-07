@@ -1,0 +1,14 @@
+{
+    "java.project.referencedLibraries": [
+        "lib/**/*.jar",
+        "/home/jagrit/lib/mysql-connector-j-8.3.0.jar"
+    ],
+
+    "java.project.sourcePaths": [
+        "CORE",
+        "CC2",
+        "Chitkara_Classes",
+        "JAVA_IMP",
+        "myself"
+    ]
+}

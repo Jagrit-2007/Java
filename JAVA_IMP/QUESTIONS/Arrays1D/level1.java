@@ -1,4 +1,4 @@
-package JAVA_IMP.QUESTIONS.Arrays1D;
+package QUESTIONS.Arrays1D;
 
 public class level1 {
     public static void main(String[] args) {
@@ -29,16 +29,16 @@ public class level1 {
 
         int[] numbers = {1,330,0,0,0,379,38,642,284,2,0,0,324,0};
 
-        int left0 = 0;
-        int right0 = numbers.length - 1;
-        int len = numbers.length;
-
-        for(int i = 0; i < numbers.length; i++)
+        int Left = 0;
+        int Right = numbers.length - 1;
+        
+        while(Right >= Left)
         {
-            
+            if(numbers[Left] != 0)
+            {
+                
+            }
         }
-
-
         for(int num : numbers)
         {
             System.out.print(num + " ");
@@ -50,19 +50,7 @@ public class level1 {
 
         int NUMBERS[] = {1,48,9,0,238,49,492,18,482};
         int count = 0;
-        for(int i = 0; i < NUMBERS.length; i++)
-        {
-            if(NUMBERS[i] > NUMBERS[i+1])
-            {
-                System.out.println("Not sorted");
-            }
-            else{
-                count++;
-                if(count == NUMBERS.length){
-                    System.out.println("Sorted");
-                }
-            }
-        }
+        
 
         // Reverse an array
 
@@ -84,12 +72,12 @@ public class level1 {
         }
         System.out.println();
 
-        // 2nd Method
+        // 2nd Method, Swapping by 2 pointer approach
 
-        int left = 0;
-        int right = arr.length-1;
+        int left = 0; // left most index
+        int right = arr.length-1; // right most index
 
-        while(right > left)
+        while(right >= left)
         {
             int temp = arr[left];
             arr[left] = arr[right];
@@ -160,9 +148,7 @@ public class level1 {
             }
         }
         secGreatest = letGreatest;
-        System.out.println(secGreatest); 
-
-
-        
+        System.out.println(secGreatest);         
     }
+
 }

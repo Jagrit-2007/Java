@@ -1,8 +1,8 @@
-package JAVA_IMP.QUESTIONS.OOPS;
+package QUESTIONS.OOPS;
 import java.util.Scanner;
 
 // Very simple concept : to access any private instance , there we use Encapsulation
-// for accessing a private instance : use "get" methods , Make it in the class it's defined it.. It uses "return" type
+// for accessing a private instance : use "get" methods , Make it in the class it's defined in.. It uses "return" type
 // setting value to a private instance: use "set" methods, Set its value in Constructor itself.. It uses "void"..
 // set methods should also be defined in class
 

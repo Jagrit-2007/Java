@@ -24,9 +24,12 @@ public class Main {
         //     System.out.println((char) data);
         // }
 
-        FileInputStream fileInputStream = new FileInputStream("/home/jagrit/Desktop/");
-        int a = fileInputStream.read();
+        // FileInputStream fileInputStream = new FileInputStream("/home/jagrit/Desktop/");
+        // int a = fileInputStream.read();
 
-        System.out.println(a);
+        // System.out.println(a);
+
+
+        FileInputStream fileInputStream = new FileInputStream("/home/jagrit/Desktop");
     }
 }

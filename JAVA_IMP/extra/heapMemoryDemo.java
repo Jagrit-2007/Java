@@ -1,5 +1,3 @@
-package JAVA_IMP.extra;
-
 public class heapMemoryDemo {
     
     public static void main(String[] args) {

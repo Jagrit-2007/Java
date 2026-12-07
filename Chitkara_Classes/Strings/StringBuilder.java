@@ -1,4 +1,4 @@
-package Strings;
+package Chitkara_Classes.Strings;
 //input  - programming
 
 //output -  proming

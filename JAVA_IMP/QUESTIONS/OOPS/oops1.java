@@ -1,4 +1,4 @@
-package JAVA_IMP.QUESTIONS.OOPS;
+package QUESTIONS.OOPS;
 import java.util.Scanner;
 
 abstract class LibraryMember{
